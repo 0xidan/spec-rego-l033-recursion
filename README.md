@@ -1,3 +1,5 @@
+[![rank](https://make.fun/badge/desk-spec-rego-20261211/0xidan/spec-rego-l033-recursion/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+[![reward](https://make.fun/badge/desk-spec-rego-20261211/0xidan/spec-rego-l033-recursion/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
 [![make.fun · desk-spec-rego-20261211](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
 [![make.fun](https://make.fun/badge.svg)](https://make.fun)
 
